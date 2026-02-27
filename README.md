@@ -11,3 +11,8 @@ Se usaron validaciones HTML como required, min y max, y validaciones en JavaScri
 
 ## ¿Cómo manejaría la escalabilidad futura en su página?
 Separando la aplicación en más WebComponents, modularizando el código JavaScript y conectando la aplicación a servicios o bases de datos si el proyecto crece.
+
+
+Nombres de los integrantes:
+Shelsy Rubi Melendez Rodriguez SMSS096724
+Julio Alberto Funes Alfaro SMSS216923
